@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>PeTIK II Jombang</title>
+
+    <style>
+        /* ===== HEADER (Navbar) ===== */
+.navbar {
+    background: linear-gradient(90deg, #009AB8, #00C1CB);
+    border-radius: 6px;
+}
+
+.navbar .nav-link,
+.navbar-brand {
+    color: white !important;
+    font-weight: 600;
+}
+
+.navbar .nav-link:hover {
+    color: #ffde59 !important; /* warna emas lembut untuk hover */
+}
+/* Membuat tulisan carousel lebih jelas */
+.footer-section {
+    background: linear-gradient(135deg, #00c1cb, #009ab8);
+    color: white;
+    padding: 40px 20px;
+    border-radius: 12px;
+}
+
+.footer-section ul li {
+    color: white;
+}
+
+.footer-section address,
+.footer-section strong {
+    color: white;
+}
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.45); /* kotak hitam transparan */
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.carousel-caption h4,
+.carousel-caption p {
+    color: #fff; /* warna tulisan putih */
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.8); /* bayangan biar makin jelas */
+}
+
+         /* Gambar footer tidak terpotong */
+   .footer-img {
+    width: 70%;        /* perkecil ukuran (bisa ganti ke 60%, 50%, dll) */
+    height: auto;      
+    object-fit: contain;
+    border-radius: 8px;
+    background: transparent; /* hapus background */
+    padding: 0;              /* hilangkan padding */
+    display: block;
+    margin: 0 auto;          /* biar foto tetap rapi di tengah */
+}
+    
+    /* Semua gambar di website jadi ukuran sama dan rapi */
+    img {
+        width: 100%;          /* Lebar selalu mengikuti container */
+        height: 250px;        /* Tinggi dibuat sama */
+        object-fit: cover;    /* Memotong foto agar proporsional & tidak gepeng */
+        border-radius: 8px;   /* Opsional: biar foto lebih halus */
+    }
+    /* Khusus carousel biar tetap rapi tinggi lebih besar */
+    .carousel-item img {
+        height: 400px;
+    }
+    </style>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Deskripsi Website -->
+    <meta name="description" content="PeTIK II Jombang">
+    <meta name="author" content="LayoutIt!">
+
+    <!-- CSS tambahan (jika ada di folder project) -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+<div class="container-fluid">
+
+    <!-- ======================== NAVBAR ======================== -->
+    <div class="row">
+        <div class="col-md-12">
+            <nav class="navbar navbar-expand-lg navbar-light bg-light">
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navContent">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <a class="navbar-brand" href="#">PeTIK II Jombang</a>
+
+                <div class="collapse navbar-collapse" id="navContent">
+                    <ul class="navbar-nav">
+                        <li class="nav-item active"><a class="nav-link" href="#">Profil</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Program</a></li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown">Menu</a>
+                            <div class="dropdown-menu">
+                                <a class="dropdown-item" href="#">Kegiatan</a>
+                                <a class="dropdown-item" href="#">Fasilitas</a>
+                                <a class="dropdown-item" href="#">Kontak</a>
+                                <div class="dropdown-divider"></div>
+                                <a class="dropdown-item" href="#">Tentang Kami</a>
+                            </div>
+                        </li>
+                    </ul>
+
+                    <form class="form-inline ms-3">
+                        <input class="form-control" type="text" placeholder="Cari..." />
+                        <button class="btn btn-primary ms-2" type="submit">Search</button>
+                    </form>
+
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item active"><a class="nav-link" href="#">Beranda</a></li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" data-toggle="dropdown">Informasi</a>
+                            <div class="dropdown-menu dropdown-menu-right">
+                                <a class="dropdown-item" href="#">Pendaftaran</a>
+                                <a class="dropdown-item" href="#">Galeri</a>
+                                <a class="dropdown-item" href="#">Lokasi</a>
+                                <div class="dropdown-divider"></div>
+                                <a class="dropdown-item" href="#">Hubungi Kami</a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+
+            <!-- ======================== CAROUSEL ======================== -->
+            <div class="carousel slide" id="carousel-400143">
+
+                <ol class="carousel-indicators">
+                    <li data-slide-to="0" data-target="#carousel-400143" class="active"></li>
+                    <li data-slide-to="1" data-target="#carousel-400143"></li>
+                    <li data-slide-to="2" data-target="#carousel-400143"></li>
+                </ol>
+
+                <div class="carousel-inner">
+
+                    <!-- ======================== SLIDE 1 ========================
+                         GANTI FOTO DI SINI: ubah src="nama_foto.jpg"
+                    -->
+                    <div class="carousel-item active">
+                        <img class="d-block w-100" alt="PeTIK II Jombang"
+                             src="WhatsApp Image 2025-12-05 at 10.00.20_8bf0f8f6.jpg">
+                        <div class="carousel-caption">
+                            <h4>SELAMAT DATANG DI PeTIK II JOMBANG</h4>
+                            <p>Pusat pendidikan teknologi informasi berbasis pesantren, mencetak generasi muda berkompetensi tinggi dan berakhlak mulia.</p>
+                        </div>
+                    </div>
+
+                    <!-- ======================== SLIDE 2 ========================
+                         GANTI FOTO DI SINI: ubah src="nama_foto.jpg"
+                    -->
+                    <div class="carousel-item">
+                        <img class="d-block w-100" alt="Fasilitas PeTIK II" 
+                            src="images.jpeg">
+                        
+                        <div class="carousel-caption">
+                            <h4>Lingkungan Belajar Modern</h4>
+                            <p>Fasilitas lengkap seperti laboratorium komputer, ruang kelas nyaman, dan suasana pesantren yang kondusif.</p>
+                        </div>
+                    </div>
+
+                    <!-- ======================== SLIDE 3 ========================
+                         GANTI FOTO DI SINI: ubah src="nama_foto.jpg"
+                    -->
+                    <div class="carousel-item">
+                        <img class="d-block w-100" alt="Santri PeTIK II" 
+                            src="images (2).jpeg">
+
+                        <div class="carousel-caption">
+                            <h4>Generasi Qur’ani Berkompetensi Digital</h4>
+                            <p>Kurikulum IT & pembinaan karakter Islami yang mempersiapkan santri menghadapi dunia kerja.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <a class="carousel-control-prev" href="#carousel-400143" data-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </a>
+                <a class="carousel-control-next" href="#carousel-400143" data-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </a>
+            </div>
+
+            <!-- ======================== QUOTE ======================== -->
+            <blockquote class="blockquote mt-3">
+                <p class="mb-0">PeTIK II Jombang telah melahirkan banyak alumni yang bekerja di perusahaan besar di bidang teknologi.</p><br>
+                <footer class="blockquote-footer">Manajemen PeTIK II Jombang</footer>
+            </blockquote>
+        </div>
+    </div>
+
+    <!-- ======================== ABOUT + JUMBOTRON ======================== -->
+    <div class="row mt-4">
+        <div class="col-md-6">
+            <div id="card-609344">
+
+                <div class="card mb-3">
+                    <div class="card-header">
+                        <a class="card-link" data-toggle="collapse" href="#card-element-456320">Tentang PeTIK II Jombang</a>
+                    </div>
+                    <div id="card-element-456320" class="collapse show">
+                        <div class="card-body">
+                            PeTIK II Jombang adalah pendidikan IT gratis bagi lulusan SMA sederajat. Program didesain untuk mencetak talenta digital kompeten dan berkarakter Islami.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <a class="collapsed card-link" data-toggle="collapse" href="#card-element-873663">Program Pendidikan</a>
+                    </div>
+                    <div id="card-element-873663" class="collapse">
+                        <div class="card-body">
+                            - Pelatihan IT selama 1 tahun<br>
+                            - Pemrograman dasar hingga lanjutan<br>
+                            - Pembinaan karakter & akhlak<br>
+                            - Bahasa Inggris & Arab<br>
+                            - Kegiatan pesantren 24 jam<br>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- ======================== JUMBOTRON ======================== -->
+        <div class="col-md-6">
+            <div class="jumbotron">
+                <h2>PeTIK II Jombang</h2>
+                <p>Program pendidikan IT gratis dengan model pesantren — membentuk santri kompeten, mandiri, dan siap bekerja.</p>
+                <p><a class="btn btn-primary btn-large" href="#">Daftar Sekarang</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======================== 3 CARD FITUR ======================== -->
+    <div class="row mt-4">
+        <div class="col-md-4">
+            <div class="card">
+                <!-- GANTI FOTO -->
+                <img class="card-img-top" src="63db31aa4a99b.jpg" alt="">
+                <div class="card-block p-3">
+                    <h5 class="card-title">Aktivitas Santri</h5>
+                    <p>Kegiatan harian: belajar IT, halaqah Qur’an, mentoring, dan pembangunan karakter.</p>
+                    <a class="btn btn-primary" href="#">Selengkapnya</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card">
+                <!-- GANTI FOTO -->
+                <img class="card-img-top" src="images.jpeg" alt="">
+                <div class="card-block p-3">
+                    <h5 class="card-title">Fasilitas Lengkap</h5>
+                    <p>Laboratorium komputer, internet cepat, asrama nyaman, dan lingkungan belajar yang mendukung.</p>
+                    <a class="btn btn-primary" href="#">Lihat Fasilitas</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card">
+                <!-- GANTI FOTO -->
+                <img class="card-img-top" src="images (1).jpeg" alt="">
+                <div class="card-block p-3">
+                    <h5 class="card-title">Prestasi & Alumni</h5>
+                    <p>Alumni bekerja sebagai programmer, IT support, UI/UX designer, dan bidang teknologi lainnya.</p>
+                    <a class="btn btn-primary" href="#">Lihat Alumni</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======================== PAGE HEADER + FOTO ======================== -->
+    <div class="row mt-5">
+        <div class="col-md-12">
+            <div class="page-header">
+                <h1>PeTIK II Jombang <small>Pendidikan Teknologi Informasi Berbasis Pesantren</small></h1>
+            </div>
+
+            <div class="row">
+                <!-- GANTI FOTO DI SETIAP IMG -->
+                <div class="col-md-4"><img class="rounded" src="Pengertian-Phyton.jpg" alt=""></div>
+                <div class="col-md-4"><img class="rounded" src="html-tagst.jpeg" alt=""></div>
+                <div class="col-md-4"><img class="rounded" src="012225.BLOG_.21st-Century-C-G.webp" alt=""></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======================== SECTION FOOTER INFO ======================== -->
+    <div class="row mt-4 footer-section">
+
+
+        <!-- FOTO KIRI (GANTI FOTO DI SINI) -->
+        <div class="col-md-4">
+            <img class="footer-img" src="WhatsApp Image 2025-12-05 at 10.00.20_2d588cce.jpg" alt="jddyjh">
+        </div>
+
+        <div class="col-md-4">
+            <ul>
+                <li>Program Pendidikan IT Gratis</li>
+                <li>Asrama & Konsumsi Disediakan</li>
+                <li>Kurikulum Berbasis Industri</li>
+                <li>Pembinaan Karakter Islami</li>
+                <li>Kegiatan Pesantren 24 Jam</li>
+                <li>Instruktur Berpengalaman</li>
+                <li>Peluang Magang & Kerja</li>
+                <li>Alumni di Perusahaan Besar</li>
+            </ul>
+        </div>
+
+        <!-- ALAMAT -->
+        <div class="col-md-4">
+            <address>
+                <strong>PeTIK II Jombang</strong><br>
+                Ds. Plosogeneng, Kecamatan Jombang<br>
+                Kabupaten Jombang, Jawa Timur<br>
+                <abbr>Telp:</abbr> 08049356779
+            </address>
+        </div>
+    </div>
+
+</div>
+
+<!-- ======================== JS ======================== -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/jquery.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/scripts.js"></script>
+
+</body>
+</html>
